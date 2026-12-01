@@ -2726,7 +2726,10 @@ $$\ln (a) = b \text{ netop når } e^b = a\,.$$
 ** Sammenhæng
 #+reveal_html: <div style="font-size: 60%;">
 #+attr_reveal: :frag (appear)
-- Vi ved $$e^{\ln(x)} = x = 10^{\log(x)}$$
+- Vi ved
+
+  \[e^{\ln(x)} = x = 10^{\log(x)}\]
+  
 - Lad os bare tage den naturlige logaritme alle steder, og se hvad der sker.
 - Det virker altså bedst at gøre sådan noget på tavlen...
 - Det endelige svar bliver $$\log(x) = \frac{\ln(x)}{\ln(10)}$$
